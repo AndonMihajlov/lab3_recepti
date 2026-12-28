@@ -41,7 +41,7 @@ class FavoriteButton extends StatelessWidget {
                   content: Text(
                     isFavorite
                         ? '${meal.name} е отстранет од омилени'
-                        : '${meal.name} е додаден во омилени ❤',
+                        : '${meal.name} е додаден во омилени',
                   ),
                 ),
               );

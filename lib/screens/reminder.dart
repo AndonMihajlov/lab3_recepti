@@ -51,7 +51,7 @@ class _ReminderScreenState extends State<ReminderScreen> {
 
   Future<void> _sendTest() async {
     await _notifications.showNow(
-      title: 'Рецепт на денот 🍽️',
+      title: 'Рецепт на денот',
       body: 'Ова е тест нотификација. Допри за да видиш рандом рецепт!',
     );
   }

@@ -41,7 +41,7 @@ class FavoritesScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      'Допри ♡ на некое јадење за да го додадеш овде.',
+                      'Допри го срцето на некое јадење за да го додадеш овде.',
                       textAlign: TextAlign.center,
                       style: TextStyle(color: Colors.grey.shade700),
                     ),

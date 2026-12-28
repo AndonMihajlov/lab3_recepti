@@ -143,7 +143,7 @@ class NotificationService {
 
     await _local.zonedSchedule(
       _dailyReminderId,
-      'Рецепт на денот 🍽️',
+      'Рецепт на денот',
       'Отвори ја апликацијата и види кој рецепт те чека денес!',
       scheduled,
       _details,
