@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "697069318035",
+    "project_id": "lab3-recepti",
+    "storage_bucket": "lab3-recepti.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697069318035:android:f8924c841d8993e4ddc266",
+        "android_client_info": {
+          "package_name": "com.example.lab3_recepti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCogl_5owLJP5eykiFjboSPPRIfGTRU1wY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
