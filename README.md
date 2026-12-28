@@ -67,7 +67,7 @@ flutter run
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/favorites.png" width="24%">
+  <img src="screenshots/meals_favorites.png" width="24%">
   <img src="screenshots/favorites.png" width="24%">
   <img src="screenshots/reminder.png" width="24%">
   <img src="screenshots/notification.png" width="24%">
